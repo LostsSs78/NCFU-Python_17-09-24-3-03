@@ -7,3 +7,5 @@ print("1" + "1")
 a = "Vitaliy"
 
 print(f"Hello, {a}")
+
+print([i for i in range(1, 10)])
